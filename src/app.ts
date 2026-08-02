@@ -32,4 +32,4 @@ app.use("/stock", stockRoutes);
 app.use("/sales", saleRoutes);
 app.use("/dashboard", dashboardRoutes);
 
-export { app };
+export default app;
